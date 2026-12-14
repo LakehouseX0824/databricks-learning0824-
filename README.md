@@ -1,2 +1,2 @@
 # databricks-learning0824-
-My PySpark and Delta Lake projects
+PySpark and Delta Lake projects
